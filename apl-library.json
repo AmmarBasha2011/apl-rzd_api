@@ -1,20 +1,20 @@
 {
-  "name": "rzd_api",
-  "package": "rzd-api",
-  "version": "1.0.0",
-  "title": "مكتبة rzd_api — مكتبة mcp_server للغة APL للغة APL",
-  "description": "مكتبة mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة mcp_server.",
-  "entry": "rzd_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rzd-api"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rzd_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rzd_api"
+ "name": "rzd_api",
+ "package": "rzd-api",
+ "version": "1.0.0",
+ "title": "مكتبة rzd_api للغة APL",
+ "description": "مكتبة mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة mcp_server.",
+ "entry": "rzd_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rzd-api"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rzd_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rzd_api"
 }
